@@ -1,5 +1,7 @@
 # CPP-DSA: Embedded Systems & IoT Practical Exercises
 
+**Student:** CALEB KIPCHIRCHIR - ADM 169391
+
 This repository contains C++ implementations for various data structure and algorithm tasks as part of the "ICS 4111: Embedded Systems & IoT" practical exercise.
 
 ## Repository Structure
